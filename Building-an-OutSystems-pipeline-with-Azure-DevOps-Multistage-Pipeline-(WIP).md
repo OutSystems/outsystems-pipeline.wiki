@@ -77,12 +77,12 @@ You may additionally add the following configuration values depending on your in
 |------|-------|---------------|
 | CICDProbe.EnvironmentURL | &lt;URL of environment where CI/CD probe is deployed&gt; | https://regression-env.example.com/ |
 | BDDFramework.EnvironmentURL | &lt;URL of environment where BDD tests will run automatically&gt; | https://regression-env.example.com/ |
-| ArchDashboard.ActivationCode | &lt;OutSystems License Activation Code&gt; | AAA.AAA.AAA.AAA.AAA.AAA.AAA.AAA |
-| ArchDashboard.APIKey | &lt;API key to authenticate request&gt; |  |
-| ArchDashboard.Hostname | &lt;Hostname of Architecture Dashboard&gt; | architecture.outsystems.com |
-| ArchDashboard.Folder | &lt;Name specification for the compressed Architecture Dashboard outputs&gt; | techdebt_data |
-| ArchDashboard.Thresholds.SecurityFindingsCount | &lt;Microsoft-hosted agent image&gt; | 10 |
-| ArchDashboard.Thresholds.TechDebtLevel | &lt;Hostname of LifeTime environment&gt; | Medium |
+| AIMentorStudio.ActivationCode | &lt;OutSystems License Activation Code&gt; | AAA.AAA.AAA.AAA.AAA.AAA.AAA.AAA |
+| AIMentorStudio.APIKey | &lt;API key to authenticate request&gt; |  |
+| AIMentorStudio.Hostname | &lt;Hostname of Architecture Dashboard&gt; | architecture.outsystems.com |
+| AIMentorStudio.Folder | &lt;Name specification for the compressed Architecture Dashboard outputs&gt; | techdebt_data |
+| AIMentorStudio.Thresholds.SecurityFindingsCount | &lt;Microsoft-hosted agent image&gt; | 10 |
+| AIMentorStudio.Thresholds.TechDebtLevel | &lt;Hostname of LifeTime environment&gt; | Medium |
 
 ### 2. Create Azure DevOps Environments
 
