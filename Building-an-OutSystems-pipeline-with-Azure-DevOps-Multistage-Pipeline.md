@@ -68,7 +68,6 @@ From the variable group previously created, select "+ Add" and provide the follo
 | Manifest.File | &lt;Name specification for the compressed pipeline manifest output&gt; | trigger_manifest.json |
 | Manifest.Folder | &lt;Folder that will store the manifest outputs&gt; | trigger_manifest |
 | OSPackage.Version | &lt;Outsystems Python package version&gt; | 0.6.0 |
-| Python.Version | &lt;Python version to run scripts&gt; | 3.10 |
 <br/>
 You may additionally add the following configuration values depending on your integrations; choose the ones that apply to you:<br/>
 <br/>
@@ -83,6 +82,7 @@ You may additionally add the following configuration values depending on your in
 | AIMentorStudio.Folder | &lt;Name specification for the AI Mentor Studio outputs&gt; | techdebt_data |
 | AIMentorStudio.Thresholds.SecurityFindingsCount | &lt;Microsoft-hosted agent image&gt; | 10 |
 | AIMentorStudio.Thresholds.TechDebtLevel | &lt;Hostname of LifeTime environment&gt; | Medium |
+| Python.Version | &lt;Python version to run scripts&gt; | 3.10 |
 
 ### 2. Create Azure DevOps Environments
 
@@ -95,7 +95,9 @@ Each Azure Environment is associated with a pipeline stage, which references it 
 
 ### 3. Create a Multistage Pipeline
 
-The easiest way to do this is by providing a YAML file containing the multistage pipeline definition. A template YAML file for the OutSystems continuous delivery pipeline is provided here (To be added later).
+The easiest way to do this is by providing a YAML file containing the multistage pipeline definition. A template YAML file for the OutSystems continuous delivery pipeline is provided [here](https://github.com/OutSystems/outsystems-pipeline/tree/master/examples/azure_devops/multistage).
+As the given template is built on [Azure DevOps templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates), which define the base functions for the pipeline to run, make sure you also copy all the provided files.
+
 
 It is highly advisable to store your template YAML file using a version control system such as Git, as this ensures that you are able to keep track of any changes made to your pipeline definition going forward. Additionally, any other supporting artifacts that you may need to run your pipeline can also be stored in a single location alongside the YAML file, and synced to the pipeline workspace folder on every run.
 
