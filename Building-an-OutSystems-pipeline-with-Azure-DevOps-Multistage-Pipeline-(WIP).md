@@ -79,8 +79,8 @@ You may additionally add the following configuration values depending on your in
 | BDDFramework.EnvironmentURL | &lt;URL of environment where BDD tests will run automatically&gt; | https://regression-env.example.com/ |
 | AIMentorStudio.ActivationCode | &lt;OutSystems License Activation Code&gt; | AAA.AAA.AAA.AAA.AAA.AAA.AAA.AAA |
 | AIMentorStudio.APIKey | &lt;API key to authenticate request&gt; |  |
-| AIMentorStudio.Hostname | &lt;Hostname of Architecture Dashboard&gt; | aimentorstudio.outsystems.com |
-| AIMentorStudio.Folder | &lt;Name specification for the compressed Architecture Dashboard outputs&gt; | techdebt_data |
+| AIMentorStudio.Hostname | &lt;Hostname of AI Mentor Studio&gt; | aimentorstudio.outsystems.com |
+| AIMentorStudio.Folder | &lt;Name specification for the AI Mentor Studio outputs&gt; | techdebt_data |
 | AIMentorStudio.Thresholds.SecurityFindingsCount | &lt;Microsoft-hosted agent image&gt; | 10 |
 | AIMentorStudio.Thresholds.TechDebtLevel | &lt;Hostname of LifeTime environment&gt; | Medium |
 
