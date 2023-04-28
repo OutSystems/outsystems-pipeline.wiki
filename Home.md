@@ -6,7 +6,8 @@
 
 ## Azure DevOps
 
-* [Building an OutSystems pipeline with Azure DevOps](Building-an-OutSystems-pipeline-with-Azure-DevOps)
+* [Building an OutSystems pipeline with Azure DevOps Multistage Pipeline](Building-an-OutSystems-pipeline-with-Azure-DevOps-Multistage-Pipeline)
+* [Building an OutSystems pipeline with Azure DevOps](Building-an-OutSystems-pipeline-with-Azure-DevOps) (Deprecated)
 
 ## Other CI/CD Tools
 
