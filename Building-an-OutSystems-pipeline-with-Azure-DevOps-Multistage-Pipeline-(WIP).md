@@ -67,7 +67,7 @@ From the variable group previously created, select "+ Add" and provide the follo
 | Artifacts.Folder | &lt;Folder that will store all pipeline outputs&gt; | Artifacts |
 | Manifest.File | &lt;Name specification for the compressed pipeline manifest output&gt; | trigger_manifest.json |
 | Manifest.Folder | &lt;Folder that will store the manifest outputs&gt; | trigger_manifest |
-| OSPackage.Version | &lt;Outsystems Python package version&gt; | 0.56.0 |
+| OSPackage.Version | &lt;Outsystems Python package version&gt; | 0.6.0 |
 | Python.Version | &lt;Python version to run scripts&gt; | 3.10 |
 <br/>
 You may additionally add the following configuration values depending on your integrations; choose the ones that apply to you:<br/>
