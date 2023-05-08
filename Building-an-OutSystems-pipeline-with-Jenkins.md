@@ -57,18 +57,20 @@ A template Jenkinsfile for the OutSystems continuous delivery pipeline [is provi
 
 Create your own copy of the supplied Jenkinsfile template and make sure that the following pipeline **environment variables** are properly set inside the newly created Jenkinsfile:
 
-```
-LifeTimeHostname=<Hostname of LifeTime environment>
-LifeTimeAPIVersion=<Version of LifeTime Deployment API to use>
-DevelopmentEnvironment=<Name of Development environment>
-RegressionEnvironment=<Name of Regression environment>
-AcceptanceEnvironment=<Name of Acceptance environment>
-PreProductionEnvironment=<Name of Pre-Production environment>
-ProductionEnvironment=<Name of Production environment>
-AuthorizationToken=credentials('<ID of Jenkins credential that stores the LifeTime authentication token>')
-ProbeEnvironmentURL=<URL of environment where CI/CD probe is deployed>
-BddEnvironmentURL=<URL of environment where BDD tests will run automatically>
-```
+| Name | Value | Example value |
+|------|-------|---------------|
+| Agent.VMImage | &lt;Microsoft-hosted agent image&gt; | ubuntu-latest |
+| LifeTimeHostname | &lt;Hostname of LifeTime environment&gt; | lifetime.example.com |
+| LifeTimeAPIVersion | &lt;Version of LifeTime Deployment API to use&gt; | 2 |
+| DevelopmentEnvironmentLabel | &lt;Name of Development environment as defined on LifeTime&gt; | Development |
+| RegressionEnvironmentLabel | &lt;Name of Regression environment as defined on LifeTime&gt; | Regression |
+| AcceptanceEnvironmentLabel | &lt;Name of Acceptance environment as defined on LifeTime&gt; | Acceptance |
+| PreProductionEnvironmentLabel | &lt;Name of Pre-Production environment as defined on LifeTime&gt; | Pre-Production |
+| ProductionEnvironmentLabel | &lt;Name of Production environment as defined on LifeTime&gt; | Production |
+| AuthorizationToken| &lt;ID of Jenkins credential that stores the LifeTime authentication token')&gt; | |
+| CICDProbeEnvironmentURL | &lt;URL of environment where CI/CD probe is deployed&gt; | |
+| BDDFrameworkEnvironmentURL | &lt;URL of environment where BDD tests will run automatically&gt; | |
+
 
 It is highly advisable to store your custom Jenkinsfile using a version control system such as Git, as this ensures that you are able to keep track of any changes made to your pipeline definition going forward. Additionally, any other supporting artifacts that you may need to run your continuous delivery pipeline can also be stored in a single location alongside the Jenkinsfile, and synced to the pipeline workspace folder on every run.
 
