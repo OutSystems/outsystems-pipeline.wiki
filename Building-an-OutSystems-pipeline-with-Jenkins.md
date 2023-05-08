@@ -11,6 +11,7 @@ Confirm that you have the following prerequisites installed before executing the
 | [JUnit](https://plugins.jenkins.io/junit) (plugin) | 1.28 | |
 | [Lockable Resources](https://plugins.jenkins.io/lockable-resources/) (plugin) | 2.7 | |
 | [Pyenv Pipeline](https://plugins.jenkins.io/pyenv-pipeline) (plugin) | 2.1.1 | |
+| [Pipeline Utility Steps](https://plugins.jenkins.io/pipeline-utility-steps/) (plugin) | 2.15.2 | |
 | Python 3 (installed on the agent) | 3.7.3 | Make sure that you also install the `pip` package installer.<br/><br/>On Windows systems, also make sure to activate the option **Add Python to PATH** in the installation wizard. |
 | Git (installed on the agent) | 2.22.0 | Required when storing the pipeline definition script in a Git repository. |
 
@@ -108,7 +109,7 @@ By leveraging the test-execution REST API, the Jenkins pipeline is able to [run 
 
 ![Test report](images/jenkins-test-report-success.png)
 
-Whenever the **Run Regression** fails, the ongoing pipeline run is marked as unstable and all subsequents stages are skipped, thus preventing a release candidate version to proceed further down the pipeline. The pipeline test report displays which tests failed and why, for easier troubleshooting of the regression errors.
+Whenever the **Run Regression** fails, the ongoing pipeline run is marked as unstable and all subsequent stages are skipped, thus preventing a release candidate version to proceed further down the pipeline. The pipeline test report displays which tests failed and why, for easier troubleshooting of the regression errors.
 
 ![Pipeline run with failed regression](images/jenkins-blue-ocean-fail.png)
 
@@ -124,7 +125,7 @@ This step in the pipeline definition serves as the "push-button" device mentione
 
 ### 4. Trigger pipeline execution remotely
 
-Triggering subsequent pipeline runs can be made directly from the Jenkins UI, as needed. This approach, however, is not desirable as it would require provisioning a Jenkins user account for each person that is allowed to trigger the pipeline - in the worst case scenario, a Jenkins account per developer.
+Triggering subsequent pipeline runs can be made directly from the Jenkins UI, as needed. This approach, however, is not desirable as it would require provisioning a Jenkins user account for each person that is allowed to trigger the pipeline - in the worst-case scenario, a Jenkins account per developer.
 
 On the other hand, the purpose of the deployment pipeline is to reduce the amount of manual work required throughout the pipeline’s flow of activities.
 
