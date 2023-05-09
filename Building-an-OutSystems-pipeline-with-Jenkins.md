@@ -37,13 +37,32 @@ Select **Add Credentials** and provide the following configuration values:
 
 ![Add Credentials](images/jenkins-add-credentials.png)
 
-### 2. Publish CI/CD Probe on Regression environment
+### 2. Publish OutSystems Forge Components
+
+#### 2.1 Publish Properties Services in all environments (Optional)
+
+Properties Services allows you to get and set Site Properties, Timers, REST References, and SOAP Reverences from the pipelines.
+
+To install the Properties Services, download the [Properties Services](https://www.outsystems.com/forge/component-overview/3966/properties-services) and publish it on every environment that you'd like to have this functionality using Service Center. Alternatively, you can install the component directly from the Service Studio interface.
+
+![properties-services](https://user-images.githubusercontent.com/50829192/198004116-85b53dd6-321b-4f11-9b24-b9cf6db67d81.png)
+
+
+#### 2.2 Publish Properties Management in the LifeTime environment (Optional)
+
+Properties Management provides the APIs to externally use the Properties Services component.
+
+To install the Properties Management, download the [Properties Management](https://www.outsystems.com/forge/component-overview/947/properties-management) and publish it on the LifeTime environment using Service Center. Alternatively, you can install the component directly from the Service Studio interface.
+
+![properties-management](https://user-images.githubusercontent.com/50829192/198004164-dbca5da4-0751-4a2a-8a85-d77cb58dcc50.png)
+
+#### 2.3 Publish CI/CD probe in the Regression environment
 
 To retrieve environment-specific information that is required when running the continuous delivery pipeline, the [CI/CD Probe](https://www.outsystems.com/forge/component-overview/6528/ci-cd-probe) Forge component must be installed on the Regression environment of your deployment pipeline.
 
 To install the CI/CD probe, download the [CI/CD Probe matching your Platform Server version](https://www.outsystems.com/forge/component-versions/6528) and publish it on the Regression environment using Service Center. Alternatively, you can install the component directly from the Service Studio interface.
 
-![CI/CD Probe on OutSystems Forge](images/forge-cicd-probe.png)
+![cicd-probe](https://user-images.githubusercontent.com/50829192/198004209-7b498134-b634-46c5-a1c1-db8328b608a0.png)
 
 > **Note**
 >
