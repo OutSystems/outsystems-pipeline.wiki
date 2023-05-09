@@ -132,9 +132,34 @@ On the other hand, the purpose of the deployment pipeline is to reduce the amoun
 
 To address this issue, the [Trigger Pipeline](https://www.outsystems.com/forge/component-overview/5670/trigger-pipeline) LifeTime plugin available on the OutSystems Forge automatically detects when new versions (tags) are available for a configured subset of LifeTime applications and triggers an associated Jenkins pipeline by leveraging the Jenkins REST API.
 
+#### 4.1 Install the Trigger Pipeline LifeTime plugin
 To install the Trigger Pipeline plugin, download the [Trigger Pipeline plugin matching your Platform Server version](https://www.outsystems.com/forge/component-versions/5670) and publish it to your LifeTime environment using Service Center. Alternatively, you can install the component directly from the Service Studio interface.
 
 ![Trigger Pipeline on OutSystems Forge](images/forge-trigger-pipeline.png)
+
+#### 4.2 Configure the Trigger Pipeline LifeTime plugin
+
+Configure the Trigger plugin module in your Lifetime Service Center using the following steps.
+
+#### 4.2.1 Integrations configuration
+
+Access the integrations tab and configure the following REST APIs:
+
+* **LifeTimeAPI:** _`https://your-lifetime-example.com/lifetimeapi/rest/v2`_
+* **PropertiesAPI:** _`https://your-lifetime-example.com/PropertiesAPI/rest/v1`_
+
+#### 4.2.2  Site Properties configuration
+
+Access the Site Properties tab and configure the following properties:
+
+* **Feature_UseTriggerManifest:** _True_
+* **ServiceAccountToken:** &lt;your LifeTime authentication token&gt;
+
+> **Note:**<br/>
+>
+> If you wish to tag changes on the fly when triggering the pipeline, the Service Account must have at least Change & Deploy permissions on the target environment.<br/>
+
+#### 4.3 Configure the plugin Default Server Settings
 
 After the plugin is successfully published in the LifeTime environment, select **Configure Triggers** from the plugin landing page in LifeTime and configure the following parameters:
 
