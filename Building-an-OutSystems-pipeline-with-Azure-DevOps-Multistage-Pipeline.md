@@ -6,6 +6,8 @@ Please confirm that you have the following prerequisites before following the st
 
 * Make sure you have the [necessary rights to configure pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/policies/set-permissions?view=azure-devops) in your Azure DevOps project.
 
+* Make sure that LifeTime is able to make calls to [Azure DevOps Services REST API](https://learn.microsoft.com/en-us/rest/api/azure/devops/?view=azure-devops-rest-7.1).
+
 * At least one [Azure Pipelines agent](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) with:
   * Python 3 installed
 
