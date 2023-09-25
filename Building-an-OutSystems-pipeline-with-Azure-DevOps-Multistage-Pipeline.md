@@ -97,11 +97,11 @@ Each Azure Environment is associated with a pipeline stage, which references it 
 
 ### 3. Create a Multistage Pipeline
 
-The easiest way to do this is by providing a YAML file containing the multistage pipeline definition. A template YAML file for the OutSystems continuous delivery pipeline is provided [here](https://github.com/OutSystems/outsystems-pipeline/tree/master/examples/azure_devops/multistage).
-As the given template is built on [Azure DevOps templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates), which define the base functions for the pipeline to run, make sure you also copy all the provided files.
+The easiest way to do this is by providing a YAML file containing the multistage pipeline definition. The template YAML files for the OutSystems continuous delivery pipeline are provided [here](https://github.com/OutSystems/outsystems-pipeline/tree/master/examples/azure_devops/multistage).
+As the given template is built on [Azure DevOps templates](https://learn.microsoft.com/en-us/azure/devops/pipelines/process/templates), which define the base functions for the pipeline to run, make sure you also copy all the provided file structure.
 
 
-It is highly advisable to store your template YAML file using a version control system such as Git, as this ensures that you are able to keep track of any changes made to your pipeline definition going forward. Additionally, any other supporting artifacts that you may need to run your pipeline can also be stored in a single location alongside the YAML file, and synced to the pipeline workspace folder on every run.
+It is highly advisable to store your template YAML files using a version control system such as Git, as this ensures that you are able to keep track of any changes made to your pipeline definition going forward. Additionally, any other supporting artifacts that you may need to run your pipeline can also be stored in a single location alongside the YAML files and synced to the pipeline workspace folder on every run.
 
 > **Note:**
 >
