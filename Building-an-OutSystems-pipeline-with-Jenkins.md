@@ -12,7 +12,8 @@ Confirm that you have the following prerequisites installed before executing the
 | [Lockable Resources](https://plugins.jenkins.io/lockable-resources/) (plugin) | 2.7 | |
 | [Pyenv Pipeline](https://plugins.jenkins.io/pyenv-pipeline) (plugin) | 2.1.1 | |
 | [Pipeline Utility Steps](https://plugins.jenkins.io/pipeline-utility-steps/) (plugin) | 2.15.2 | |
-| Python 3 (installed on the agent) | 3.7.3 | Make sure that you also install the `pip` package installer.<br/><br/>On Windows systems, also make sure to activate the option **Add Python to PATH** in the installation wizard. |
+| [Workspace Cleanup Plugin](https://plugins.jenkins.io/ws-cleanup/) (plugin) | 0.45 | |
+| Python 3 (installed on the agent) | 3.10 | Make sure that you install the `pip` package installer and `virtualenv` package.<br/><br/>On Windows systems, also make sure to activate the option **Add Python to PATH** in the installation wizard. |
 | Git (installed on the agent) | 2.22.0 | Required when storing the pipeline definition script in a Git repository. |
 
 Refer to the [Jenkins documentation](https://jenkins.io/doc/book/managing/plugins/) on how to install Jenkins plugins.
