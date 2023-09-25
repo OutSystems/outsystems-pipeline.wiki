@@ -2,21 +2,47 @@ This guide provides a step-by-step description of how to implement a [recommende
 
 ## Prerequisites
 
-Confirm that you have the following prerequisites installed before executing the steps described in this guide:
+Please confirm that you have the following prerequisites before following the steps described in this guide:
 
-| Prerequisite | Version used for this guide | Notes |
-|--------------|-----------------------------|-------|
-| Jenkins Automation Server | 2.176.1 | [Install Jenkins](https://jenkins.io/doc/book/installing/) on a separate machine from the OutSystems platform. |
-| [Blue Ocean](https://plugins.jenkins.io/blueocean) (plugin) | 1.17.0 | |
-| [JUnit](https://plugins.jenkins.io/junit) (plugin) | 1.28 | |
-| [Lockable Resources](https://plugins.jenkins.io/lockable-resources/) (plugin) | 2.7 | |
-| [Pyenv Pipeline](https://plugins.jenkins.io/pyenv-pipeline) (plugin) | 2.1.1 | |
-| [Pipeline Utility Steps](https://plugins.jenkins.io/pipeline-utility-steps/) (plugin) | 2.15.2 | |
-| [Workspace Cleanup Plugin](https://plugins.jenkins.io/ws-cleanup/) (plugin) | 0.45 | |
-| Python 3 (installed on the agent) | 3.10 | Make sure that you install the `pip` package installer and `virtualenv` package.<br/><br/>On Windows systems, also make sure to activate the option **Add Python to PATH** in the installation wizard. |
-| Git (installed on the agent) | 2.22.0 | Required when storing the pipeline definition script in a Git repository. |
+### Jenkins Plugins
 
-Refer to the [Jenkins documentation](https://jenkins.io/doc/book/managing/plugins/) on how to install Jenkins plugins.
+Ensure that you have the following Jenkins plugins installed:
+
+| Plugin Name                                      | Version used for this guide |
+| ------------------------------------------------ | ------- |
+| [Blue Ocean](https://plugins.jenkins.io/blueocean) | 1.17.0 |
+| [JUnit](https://plugins.jenkins.io/junit) | 1.28 |
+| [Lockable Resources](https://plugins.jenkins.io/lockable-resources/) | 2.7 |
+| [Pyenv Pipeline](https://plugins.jenkins.io/pyenv-pipeline) | 2.1.1 |
+| [Pipeline Utility Steps](https://plugins.jenkins.io/pipeline-utility-steps/) | 2.15.2 |
+| [Workspace Cleanup Plugin](https://plugins.jenkins.io/ws-cleanup/) | 0.45 |
+
+You can install these plugins through the [Jenkins Plugin Manager](https://jenkins.io/doc/book/managing/plugins/).
+
+### Other Requirements
+
+In addition to the Jenkins plugins, you must also meet the following requirements:
+
+#### Jenkins Remote Access API
+
+Make sure that LifeTime is able to make calls to the [Jenkins Remote Access API](https://www.jenkins.io/doc/book/using/remote-access-api/).
+
+#### Jenkins Agent
+
+You should have at least one [Jenkins agent](https://www.jenkins.io/doc/book/using/using-agents/) with:
+
+* Python 3 installed
+
+* Access to PyPI.org
+
+* HTTPS connectivity with LifeTime
+
+* HTTPS connectivity with the front-end servers that are going to run test suites
+
+> **Note:**
+>
+> Ensure that you also install the `pip` package installer in your agent.<br/>
+> Additionally, for Windows OS agents, make sure to activate the option "Add Python to PATH" in the installation wizard.
 
 ## Step-by-step configuration guide
 
