@@ -12,6 +12,9 @@ The **Trigger Pipeline Connector** enhances your CI/CD pipeline triggering optio
 
 To customize the API call that will be made to your CI/CD tool, clone the TriggerPipelineConnector module and customize the TriggerPipelineServer server action to implement the logic of the API call that will be made to your CI/CD tool.
 
+![image](https://github.com/OutSystems/outsystems-pipeline/assets/50829192/6a7d8411-10d3-4a47-baa6-205c9355777d)
+
+
 ## 3. Configure the Trigger Pipeline LifeTime Plugin to use your custom Connector
 ### 3.1 Get the API Key from your custom Connector module
 To obtain the API Key, access the Site Properties tab and retrieve the APIKey value.
