@@ -31,6 +31,9 @@ Select **Configure Triggers** from the plugin landing page in LifeTime and confi
 * **Pipeline Server Address:** _&lt;Your Pipeline Server instance address.&gt;_
 * **Pipeline Server Credentials:** _&lt;Credentials of an account with enough permissions for running pipeline jobs.&gt;_
 
+![image](https://github.com/OutSystems/outsystems-pipeline/assets/50829192/9702d575-48cf-4be8-b156-70a1c533d4e5)
+
+
 ### 4.2 Create a Pipeline Trigger
 Pipeline triggers can be configured by providing the following data:
 
