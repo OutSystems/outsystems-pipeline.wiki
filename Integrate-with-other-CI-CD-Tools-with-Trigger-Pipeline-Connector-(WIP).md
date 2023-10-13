@@ -38,6 +38,7 @@ Select **Configure Triggers** from the plugin landing page in LifeTime and confi
 Pipeline triggers can be configured by providing the following data:
 
 * **Pipeline:** _&lt;Unique name that identifies the pipeline&gt;_
+* **Trigger on Schedule:** _&lt;Flag to trigger the pipeline based on a predefined schedule&gt;_
 * **Source Environment:** _&lt;Select your OutSystems source environment.&gt;_
 * **Environment Labels (optional):** _&lt;Define the label assigned to each OutSystems environment along the deployment path&gt;_
 * **Applications:** _&lt;List of LifeTime applications that will trigger the CI/CD pipeline, identifying which ones are Test applications&gt;_
