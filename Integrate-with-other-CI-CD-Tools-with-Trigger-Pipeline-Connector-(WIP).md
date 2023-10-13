@@ -1,4 +1,4 @@
-# LifeTime Pipeline Trigger Plugin - Trigger Pipeline Connector
+# Trigger Pipeline Connector
 
 Welcome to the documentation for the latest feature of the [LifeTime Pipeline Trigger Plugin](https://www.outsystems.com/forge/component-overview/5670/trigger-pipeline): the **Trigger Pipeline Connector**. This addition empowers you to customize CI/CD pipeline triggers according to your preferred tool, be it GitLab Pipelines, GitHub Actions, GoCD, or any other CI/CD solution.
 
