@@ -15,12 +15,23 @@ To customize the API call that will be made to your CI/CD tool, clone the Trigge
 ![image](https://github.com/OutSystems/outsystems-pipeline/assets/50829192/6a7d8411-10d3-4a47-baa6-205c9355777d)
 
 
-## 3. Configure the Trigger Pipeline LifeTime Plugin to use your custom Connector
+## 3. Configure the Trigger Pipeline LifeTime Plugin
+Use the following steps to set up your custom Connector in the Trigger plugin module.
+
 ### 3.1 Get the API Key from your custom Connector module
 To obtain the API Key, access the Site Properties tab and retrieve the APIKey value.
 
 ### 3.2 Configure TriggerPipeline module
+
+#### 3.2.1 Site Properties Configuration
+
 Access the Site Properties tab and set the ConnectorAPIKey with the APIKey value.
+
+#### 3.2.2 Integration configuration
+
+Access the integrations tab and configure the following REST API:
+
+* **ConnectorAPI:** _`https://your-lifetime-example.com/your-custom-pipeline-connector-module/rest/ConnectorAPI`_
 
 ## 4. Create Pipeline Triggers using your custom Connector
 ### 4.1 Configure the plugin Default Server Settings
