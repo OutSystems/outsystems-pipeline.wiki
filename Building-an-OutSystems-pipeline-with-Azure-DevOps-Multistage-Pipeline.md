@@ -184,7 +184,7 @@ After the plugin is successfully published and configured in the LifeTime enviro
 * **Source Environment:** _&lt;Select your OutSystems source environment.&gt;_
 * **Pipeline Server Type:** _Azure DevOps_
 * **Pipeline Server Address:** _&lt;Your Azure Pipeline instance address, including organization and project. For example, `https://dev.azure.com/{organization}/{project}`.&gt;_
-* **Pipeline Server Credentials:** _&lt;Credentials of an Azure user account with enough permissions for running pipeline jobs. You must use a [personal access token](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops) instead of a regular password for this authentication, and we recommended creating a dedicated user for this purpose.&gt;_
+* **Pipeline Server Credentials:** _&lt;Credentials of an Azure user account, including the username and a [personal access token](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate?view=azure-devops) with sufficient permissions for running pipeline jobs. We recommended creating a dedicated user or service account for this purpose.&gt;_
 
 #### 5.4 Create a Pipeline trigger
 
