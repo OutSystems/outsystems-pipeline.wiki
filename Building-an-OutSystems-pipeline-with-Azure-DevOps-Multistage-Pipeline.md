@@ -84,7 +84,7 @@ You may additionally add the following configuration values depending on your in
 | AIMentorStudio.Folder | &lt;Name specification for the AI Mentor Studio outputs&gt; | techdebt_data |
 | AIMentorStudio.Thresholds.SecurityFindingsCount | &lt;Microsoft-hosted agent image&gt; | 10 |
 | AIMentorStudio.Thresholds.TechDebtLevel | &lt;Hostname of LifeTime environment&gt; | Medium |
-| Python.Version | &lt;Python version to run scripts&gt; | 3.10 |
+| Python.Version | &lt;Python version to run scripts&gt; | 3.13 |
 
 ### 2. Create Azure DevOps Environments
 
